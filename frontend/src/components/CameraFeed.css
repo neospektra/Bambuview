@@ -1,0 +1,123 @@
+.camera-feed {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+}
+
+.camera-loading,
+.camera-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.camera-error {
+  color: var(--text-secondary);
+}
+
+.camera-info {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  text-align: left;
+  max-width: 100%;
+}
+
+.camera-info p {
+  margin: 0.5rem 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.camera-info strong {
+  color: var(--text-primary);
+}
+
+.rtsp-info {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.rtsp-info code {
+  display: block;
+  padding: 0.75rem;
+  background: var(--bg-tertiary);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+  word-break: break-all;
+  margin: 0.5rem 0;
+}
+
+.info-note {
+  font-size: 0.75rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.camera-canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rtsp-preview {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.rtsp-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.rtsp-placeholder svg {
+  opacity: 0.5;
+}
+
+.rtsp-placeholder p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.rtsp-placeholder small {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.rtsp-url {
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.rtsp-url code {
+  display: block;
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+  word-break: break-all;
+  text-align: center;
+}
